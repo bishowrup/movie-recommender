@@ -1,0 +1,30 @@
+# Ignore Python virtual environments
+.venv/
+env/
+venv/
+
+# Ignore Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore large files
+*.pkl
+
+# Ignore environment files
+.env
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Ignore large pickle files
+*.pkl
+
+# Ignore Python virtual environments
+.venv/
+env/
+venv/
+
+# Ignore environment files
+.env
